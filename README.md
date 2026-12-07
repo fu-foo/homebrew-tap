@@ -14,4 +14,5 @@ Installing through Homebrew also avoids the macOS Gatekeeper "unidentified
 developer" warning you get from a raw browser download: brew-installed binaries
 aren't quarantined, so `sazare-server` just runs.
 
-The formula tracks the latest [release](https://github.com/fu-foo/fhir-sazare/releases).
+Each formula tracks its project's latest release and is refreshed
+automatically by a daily workflow.
