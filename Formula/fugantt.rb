@@ -5,24 +5,24 @@
 class Fugantt < Formula
   desc "Gantt chart with plan against actual, counted in working days"
   homepage "https://github.com/fu-foo/fugantt"
-  version "1.3.2"
+  version "1.4.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/fu-foo/fugantt/releases/download/v1.3.2/fugantt-macos-arm64.tar.gz"
-      sha256 "f235ae1937ceb8239d28072ed1e41a3b222ca3180a9eea288ce28f194f60748f"
+      url "https://github.com/fu-foo/fugantt/releases/download/v1.4.0/fugantt-macos-arm64.tar.gz"
+      sha256 "a0108a2a17d91d77e1db73d46246c206382d874f799743ae3f8469085df35e07"
     end
     on_intel do
-      url "https://github.com/fu-foo/fugantt/releases/download/v1.3.2/fugantt-macos-x86_64.tar.gz"
-      sha256 "05a074e35d9ed4489ba67e8421e3947538e78acd8b28d0dfbf4aa6b70d6aa671"
+      url "https://github.com/fu-foo/fugantt/releases/download/v1.4.0/fugantt-macos-x86_64.tar.gz"
+      sha256 "4c2af0dd130a91a591332b2b42ed47d563bf41b27f4804f68925e4a517c584f6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/fu-foo/fugantt/releases/download/v1.3.2/fugantt-linux-x86_64.tar.gz"
-      sha256 "51789fe7a2386d55cb65c60ea5f973841890ca6f2c709bd06eec0f7febc059f6"
+      url "https://github.com/fu-foo/fugantt/releases/download/v1.4.0/fugantt-linux-x86_64.tar.gz"
+      sha256 "52cb4f2a6f78b8139841a202674868e045abce676eb9788195235e171bc39190"
     end
   end
 
