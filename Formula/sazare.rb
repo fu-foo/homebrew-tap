@@ -9,28 +9,28 @@
 class Sazare < Formula
   desc "Single-binary FHIR R4 server — the easiest way to run FHIR locally"
   homepage "https://github.com/fu-foo/fhir-sazare"
-  version "0.32.10"
+  version "0.33.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/fu-foo/fhir-sazare/releases/download/v0.32.10/sazare-server-macos-arm64.tar.gz"
-      sha256 "11c40cb524014d8e90fba0455716908e1c32f0615dde990ea63ef8efe367fa07"
+      url "https://github.com/fu-foo/fhir-sazare/releases/download/v0.33.0/sazare-server-macos-arm64.tar.gz"
+      sha256 "ca7887d27d3f8b2ff5963ac18f00c2e55bc3da2402f10aaa74f782a863c9ea04"
     end
     on_intel do
-      url "https://github.com/fu-foo/fhir-sazare/releases/download/v0.32.10/sazare-server-macos-amd64.tar.gz"
-      sha256 "cf902c2bbeeb8e08fe7bc2c105f20dc6f6d4d2383de6efb9970efc492bbe06b1"
+      url "https://github.com/fu-foo/fhir-sazare/releases/download/v0.33.0/sazare-server-macos-amd64.tar.gz"
+      sha256 "cf2adb4e1b703c9dcc7caae28cd1239ade34b6bb977661293f7523d8c1eb5991"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fu-foo/fhir-sazare/releases/download/v0.32.10/sazare-server-linux-arm64.tar.gz"
-      sha256 "2098c56ddb90b4bbfcc370498a0de1d89d9c8132a78647fef6bcb181cbdce453"
+      url "https://github.com/fu-foo/fhir-sazare/releases/download/v0.33.0/sazare-server-linux-arm64.tar.gz"
+      sha256 "e250d6ecb8b2c4e3bf7a6dea0e86ce0c60d5557f6fb375fad32e0731e8a0c925"
     end
     on_intel do
-      url "https://github.com/fu-foo/fhir-sazare/releases/download/v0.32.10/sazare-server-linux-amd64.tar.gz"
-      sha256 "93e49aeacbbd6cc74b7982dd67b0ffe852f1103a3dbf8ae35f2c034e2a43ac26"
+      url "https://github.com/fu-foo/fhir-sazare/releases/download/v0.33.0/sazare-server-linux-amd64.tar.gz"
+      sha256 "eb1638f30813cfcd530b09cb333acdf67c5669c562720daba1b81b7d670f1206"
     end
   end
 
